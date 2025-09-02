@@ -10,8 +10,6 @@ public class Main {
         String input = scanner.nextLine();
         String result = Calculator.calculate(input);
         System.out.println(result);
-
-
         }
 }
 
